@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: primary-page
+
+data:
+  index.html: |
+    <html>
+    <body>
+    <h1>Primary Region - Mumbai</h1>
+    <p>Cluster: prod-eks</p>
+    </body>
+    </html>
